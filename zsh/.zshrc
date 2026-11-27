@@ -1,7 +1,7 @@
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$PATH:/opt/nvim/"
 
-export EDITOR="nvim"
+export EDITOR="vim"
+
 
 # Initialize Zsh Completions
 autoload -Uz compinit
@@ -50,6 +50,15 @@ fi
 
 alias lt="eza -l --tree --level 1 --icons=always --all"
 alias cdq="z"
+alias kiro="kiro-cli --v3"
+alias zlj="zellij"
 
 # Sheldon
 eval "$(sheldon source)"
+
+# fnm
+FNM_PATH="/home/nam_pham/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell zsh)"
+fi
