@@ -7,6 +7,10 @@ The utilities include:
 * Neovim: My text editor
 * Starship: Decorating terminal prompts
 * Atuin: Commands history mananger
+* Sheldon: Zsh plugin manager
+* Yazi: Terminal file manager
+* Zellij: Terminal multiplexer
+* Zed: Code editor (fonts, theme and project panel settings)
 
 ## How to use this repo
 
@@ -19,7 +23,7 @@ After installing `stow`, follow the below steps:
 2. Move into the `~/dotfiles` folder and run the following command to create symlinks to the dotfiles:
 
 ```bash
-stow zsh nvim starship atuin  --adopt
+stow zsh nvim starship atuin sheldon yazi zellij zed --adopt
 ```
 
 **NOTE**: The `--adopt` flag will pulls whatever current config you have in your environment and combine that with the config in this repo.
